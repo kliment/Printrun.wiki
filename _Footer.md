@@ -1,0 +1,1 @@
+Software that doesn't support Linux is Shit !
