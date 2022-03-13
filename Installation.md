@@ -1,7 +1,7 @@
 ## Windows
-Windows installation works best with Powershell. Make sure you have a python 3 Enviroment installed.
+Windows installation works best with Powershell. Make sure you have a python 3 environment installed.
 
-Prequisits:
+Prerequisites:
 1. git installed
 2. python 3 installed
 4. lxml downloaded and installed (https://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml)
