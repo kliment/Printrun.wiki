@@ -18,3 +18,10 @@ Do not expose those connections to the internet and allow them only in your loca
 
 ### How to run Pronterface with multiple printers and individual config file for each printer?
 Multiple printer config files [#1416](https://github.com/kliment/Printrun/issues/1416)
+
+### Can't open Pronterface and/or Pronterface reports error message "AttributeError: 'NoneType' object has no attribute 'write' at start-up, how to fix this?
+This usually happen when you update from Pronterface version 1.6 to Pronterface version 2.x. The config file `printrunconf.ini` (for Windows) or `pronsolerc` (for macOS or Linux) are not compatible between both versions. Do not switch between those versions.
+ 
+Solution: Close Pronterface and delete/rename the old config file when this error happen.
+
+See [#1462](https://github.com/kliment/Printrun/issues/1462), [#1458](https://github.com/kliment/Printrun/issues/1458)
